@@ -1,0 +1,100 @@
+=== VALIDACION DEL ARCHIVO DE ANOMALIAS ECG ===
+Archivo fuente: pacientes_ecg_anomalos.dat
+================================================
+
+PACIENTE #1
+  ID: 1
+  Numero de anomalias ECG: 30
+  Anomalias:
+    Lectura: 1:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 2:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 3:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 4:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 5:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 6:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 7:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 8:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 9:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 10:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 11:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 12:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 13:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 14:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 15:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 16:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 17:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 18:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 19:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 20:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 21:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 22:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 23:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 24:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 25:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 26:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 27:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 28:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 29:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+    Lectura: 30:
+      Fecha/Hora: 25/06/2025 01:00:00.000
+      Valor ECG: 39.800000
+
+ERROR: Lectura incompleta del ID del paciente
